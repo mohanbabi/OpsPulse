@@ -50,12 +50,3 @@ cd OpsPulse
 npm install
 npx react-native run-android
 ```
-
----
-
-Would you like me to:
-
-- 📁 Create this file locally and give you the command to commit it?
-- Or paste it in a GitHub UI via browser?
-
-Let me know how you want to proceed.
